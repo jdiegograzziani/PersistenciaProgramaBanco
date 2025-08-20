@@ -1,0 +1,18 @@
+{
+    "1097185445": {
+        "nombre": "Juan Diego Monsalve",
+        "email": "jmonsalvegzn@gmail.com",
+        "edad": 18,
+        "saldo": 3000000.0,
+        "contacto": {
+            "movil": "3157013956",
+            "fijo": "000"
+        },
+        "ubicacion": {
+            "pais": "Colombia",
+            "dep": "Santander",
+            "ciudad": "Bucaramanga"
+        },
+        "activa": true
+    }
+}
